@@ -40,7 +40,7 @@ jobs:
       name: pypi
       url: https://pypi.org
     permissions:
-      id-token: write # Required for Trusted Publishing & Provenance
+      id-token: write
 
     steps:
       - name: Download build artifacts
